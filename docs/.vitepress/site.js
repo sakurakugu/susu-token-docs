@@ -96,11 +96,6 @@ export const sidebar = {
   ],
 }
 
-// 保留旧站路径（/quickstart、/faq、/clients/*）的侧边栏，避免旧入口失效。
-sidebar['/quickstart'] = sidebar['/docs/']
-sidebar['/faq'] = sidebar['/docs/']
-sidebar['/clients/'] = sidebar['/docs/']
-
 export const enSidebar = {
   '/en/docs/': [
     {
