@@ -1,0 +1,35 @@
+# FAQ
+
+For failed requests or a client that cannot connect, see [Troubleshooting](/en/docs/troubleshooting). For groups, account pools, inference credits, and other terms, see [Core Concepts](/en/docs/concepts).
+
+## How do I get in touch about enterprise integration?
+
+An enterprise group is now open. For enterprise integration, API integration, or partnership enquiries, join QQ group `794504445`.
+
+## Why do model detection sites report a high fake rate?
+
+Model detection sites and leaderboards are not fully reliable. Some suffer from paid rankings, sample bias, or opaque detection methods. Models called through aggregators such as OpenRouter are also frequently misclassified as "fake" by these tools.
+
+Treat the results as a reference only, not as the sole basis for judging whether a model is genuine.
+
+## Which group covers image generation?
+
+For image generation through the API, choose a group based on the model you need:
+
+| Group           | Example models                                        |
+| --------------- | ----------------------------------------------------- |
+| `ChatGPT Image` | `gpt-image-2.6-flare`, `gpt-image-2.6-sunburst`       |
+| `Google Image`  | `nano-banana-2`, `nano-banana-2.1`, `nano-banana-pro` |
+| `Grok Image`    | `grok-imagine-image-2.0`                              |
+
+Select the corresponding group when creating an API key. Check the [model marketplace](https://susutoken.com/models) for the full model list and current multipliers. In the web [Creative Studio](/en/docs/susutoken/creative), select a model directly; no API key is needed.
+
+A group without image generation returns 403 `Image generation is not enabled for this group`, see [Error Codes](/en/docs/errors#group-capabilities).
+
+## How can I generate images?
+
+- **Web Creative Studio**: Visit the [SusuToken Creative Studio](https://susutoken.com/creative) directly. Generate images online with no API setup or client downloads required.
+
+## Image requests time out during a long wait
+
+Use the [current API address](/en/docs/susutoken/endpoints), then try [Streaming Images](/en/docs/susutoken/image-streaming). The client must support SSE and confirm success from the final image event.

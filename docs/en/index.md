@@ -1,0 +1,33 @@
+---
+layout: home
+
+hero:
+  name: SusuToken
+  text: Docs
+  tagline: A unified interface for large language models. One API key to call models from many providers inside the client you already use.
+  actions:
+    - theme: brand
+      text: Quickstart
+      link: /en/docs/quickstart
+    - theme: alt
+      text: Console
+      link: https://susutoken.com/dashboard
+
+features:
+  - title: Connect a Client
+    details: Installation and setup for coding clients including Claude Code, Codex, and DeepSeek Harness.
+    link: /en/docs/quickstart
+    linkText: Getting started
+  - title: Understand Billing
+    details: Groups and multipliers, inference credits, and the order subscriptions and balance are charged.
+    link: /en/docs/concepts
+    linkText: Core concepts
+  - title: Fix a Problem
+    details: Locate issues by status code, with the full error reference and a report template.
+    link: /en/docs/troubleshooting
+    linkText: Start troubleshooting
+  - title: Work as a Team
+    details: Share the owner's balance while members keep their own keys and daily, weekly, or monthly limits.
+    link: /en/docs/susutoken/team
+    linkText: Team features
+---
