@@ -44,7 +44,7 @@
 
 接入完成后可按需使用：
 
-- [创作台](https://susutoken.com/creative) — 无需客户端与 API 配置，网页端在线生成图片
+<!-- - [创作台](https://susutoken.com/creative) — 无需客户端与 API 配置，网页端在线生成图片 -->
 - [复合 Key](/docs/susutoken/composite-key) — 一个 Key 绑定多个分组，用前缀切换
 - [Fast 模式](/docs/susutoken/fast-mode) — 在 Key 上强制开启高优先级通道
 - [团队](/docs/susutoken/team) — 多人共用所有者的余额，各自建 Key
@@ -54,6 +54,6 @@
 
 - [排障](/docs/troubleshooting) — 按症状定位，含反馈模板
 - [错误码](/docs/errors) — 完整错误码清单
-- [FAQ](/docs/faq) — 企业接入、模型检测等常见问题
+- [FAQ](/docs/faq) — 模型检测等常见问题
 - [API 端点](/docs/susutoken/endpoints) — 端点选择与废弃线路迁移
 - [使用政策](/docs/tos/usage-policy) — 哪些用法会导致封禁

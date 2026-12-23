@@ -65,28 +65,10 @@ Top-ups are processed through Stripe. Alipay and other former channels have all 
 Each transaction carries a **fixed fee of 2.7 CNY**. The variable fee (2.2% of the transaction total) has been waived. The fixed fee does not scale with the amount, so larger single top-ups spread that cost further.
 -->
 
-## Plan Name Mapping
-
-::: details Former and current names
-Plan names were standardised. Only the names changed - prices, allowances, entitlements, and active services are unaffected. Existing plans display under the new names automatically.
-
-| Former name | Current name |
-| ----------- | ------------ |
-| Basic       | Lite         |
-| Standard    | Lite+        |
-| Pro         | Plus         |
-| Max         | Plus+        |
-| Ultra       | Pro          |
-| Elite       | Pro+         |
-| Enterprise  | Max          |
-| Ultimate    | Max+         |
-
-:::
-
 ## Related Pages
 
 - [Core Concepts](/en/docs/concepts) - groups, account pools, and billing order
 - [Model marketplace](https://susutoken.com/models) - prices for every model
 - [Top-up/Subscription](https://susutoken.com/purchase) - buy inference credits
-- [Invoices](/en/docs/susutoken/invoice) - how invoices are handled
+<!-- - Invoices (temporarily hidden) -->
 - [Referral Rewards](/en/docs/susutoken/referral) - earn credits by inviting others

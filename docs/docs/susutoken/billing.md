@@ -45,7 +45,7 @@ Token 计费模型按输入、输出和缓存用量分别计费。读取价格�
 
 ### 订阅
 
-通常更便宜，有效期 30 天。当前在售套餐共八档，从低到高为 `Lite`、`Lite+`、`Plus`、`Plus+`、`Pro`、`Pro+`、`Max`、`Max+`，均只有月额度，没有日限额或周限额。各档月额度和价格在 [充值/订阅页面](https://susutoken.com/purchase) 查看。历史套餐的额度与限额以 [我的订阅](https://susutoken.com/subscriptions) 显示为准。
+通常更便宜，有效期 30 天。当前在售套餐共八档，从低到高为 `Lite`、`Basic`、`Standard`、`Pro`、`Max`、`Ultra`、`Elite`、`Enterprise`、`Ultimate`，均只有月额度，没有日限额或周限额。各档月额度和价格在 [充值/订阅页面](https://susutoken.com/purchase) 查看。历史套餐的额度与限额以 [我的订阅](https://susutoken.com/subscriptions) 显示为准。
 
 重复购买同一个订阅不会并行新增一份，而是延长时间，后一次在上一个订阅失效后生效。
 
@@ -65,28 +65,10 @@ Token 计费模型按输入、输出和缓存用量分别计费。读取价格�
 每笔交易收取 **2.7 元固定手续费**，浮动手续费（交易总额的 2.2%）已免除。固定费用不随金额变化，单次充值金额越高，分摊到每笔的成本越低。
 -->
 
-## 套餐名称对照
-
-::: details 曾用名与现用名
-套餐名称已统一调整，仅涉及名称，价格、额度、权益和已开通的服务都不受影响。已购买的套餐自动显示为新名称。
-
-| 原名称     | 新名称 |
-| ---------- | ------ |
-| Basic      | Lite   |
-| Standard   | Lite+  |
-| Pro        | Plus   |
-| Max        | Plus+  |
-| Ultra      | Pro    |
-| Elite      | Pro+   |
-| Enterprise | Max    |
-| Ultimate   | Max+   |
-
-:::
-
 ## 相关入口
 
 - [核心概念](/docs/concepts) — 分组、号池与扣费顺序
 - [模型广场](https://susutoken.com/models) — 查看所有模型的价格
 - [充值/订阅](https://susutoken.com/purchase) — 购买推理积分
-- [发票说明](/docs/susutoken/invoice) — 发票和 invoice 处理方式
+<!-- - 发票说明（暂时隐藏） -->
 - [邀请返利](/docs/susutoken/referral) — 邀请好友获得返利

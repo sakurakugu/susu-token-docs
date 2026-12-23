@@ -130,7 +130,7 @@ Additional notes:
 - If you leave a team and rejoin later, your previous team keys are **not** restored and must be recreated.
 - A team key requires both the owning member's account and the paying owner's account to be active. If either is deactivated, requests fail.
 - When a team member triggers content moderation, the violation record and any enforcement apply to **that member**. The owner is recorded only as the payer and is not penalized because of it.
-- Team spending shares the same billing as the owner's personal spending. There is no separate team invoice.
+- Team spending shares the same billing as the owner's personal spending. No separate team billing is provided.
 
 ## Related Links
 

@@ -54,7 +54,7 @@ export const sidebar = {
       text: '账户与费用',
       items: [
         { text: '计费说明', link: '/docs/susutoken/billing' },
-        { text: '发票说明', link: '/docs/susutoken/invoice' },
+        // { text: '发票说明', link: '/docs/susutoken/invoice' },
         { text: '团队', link: '/docs/susutoken/team' },
         { text: '邀请返利', link: '/docs/susutoken/referral' },
       ],
@@ -73,10 +73,10 @@ export const sidebar = {
         { text: 'WorkBuddy', link: '/docs/agents/workbuddy' },
       ],
     },
-    {
+    /* {
       text: '图像创作',
       items: [{ text: '创作台', link: '/docs/susutoken/creative' }],
-    },
+    }, */
     {
       text: '故障处理',
       items: [
@@ -123,7 +123,7 @@ export const enSidebar = {
       text: 'Account & Billing',
       items: [
         { text: 'Billing', link: '/en/docs/susutoken/billing' },
-        { text: 'Invoices', link: '/en/docs/susutoken/invoice' },
+        // { text: 'Invoices', link: '/en/docs/susutoken/invoice' },
         { text: 'Team', link: '/en/docs/susutoken/team' },
         { text: 'Referral Rewards', link: '/en/docs/susutoken/referral' },
       ],
@@ -142,10 +142,10 @@ export const enSidebar = {
         { text: 'WorkBuddy', link: '/en/docs/agents/workbuddy' },
       ],
     },
-    {
+    /* {
       text: 'Image Creation',
       items: [{ text: 'Creative Studio', link: '/en/docs/susutoken/creative' }],
-    },
+    }, */
     {
       text: 'Troubleshooting',
       items: [
