@@ -21,7 +21,7 @@
 
 倍率作用于模型原价，[模型广场](https://susutoken.com/models) 显示的价格已包含倍率，即为最终扣费价格。
 
-分组是 API Key 的属性，与账户的订阅套餐（Lite / Plus / Pro 等）无关。
+分组是 API Key 的属性，与账户的订阅套餐（Lite / Pro / Max 等）无关。
 
 `Claude Max` 分组仅接受 `Claude Code` 客户端，其他客户端会返回 403 `this group only allows Claude Code clients`。选择分组前请查看模型广场中的客户端限制，见 [Claude Max 分组](/docs/agents/claude-code#claude-max-分组)。
 

@@ -16,7 +16,7 @@ Token 计费模型按输入、输出和缓存用量分别计费。读取价格�
 
 分组之间的倍率与客户端限制各不相同。选择前请查看 [核心概念](/docs/concepts#分组) 与模型广场中的分组说明。
 
-分组是 API Key 的属性，与下方的订阅套餐（Lite / Plus / Pro 等）无关，两者名称相近但不是一回事。
+分组是 API Key 的属性，与下方的订阅套餐（Lite / Pro / Max 等）无关，两者名称相近但不是一回事。
 
 **示例**
 
@@ -45,7 +45,7 @@ Token 计费模型按输入、输出和缓存用量分别计费。读取价格�
 
 ### 订阅
 
-通常更便宜，有效期 30 天。当前在售套餐共八档，从低到高为 `Lite`、`Basic`、`Standard`、`Pro`、`Max`、`Ultra`、`Elite`、`Enterprise`、`Ultimate`，均只有月额度，没有日限额或周限额。各档月额度和价格在 [充值/订阅页面](https://susutoken.com/purchase) 查看。历史套餐的额度与限额以 [我的订阅](https://susutoken.com/subscriptions) 显示为准。
+通常更便宜，有效期 30 天。当前在售套餐共九档，从低到高为 `Lite`、`Basic`、`Standard`、`Pro`、`Max`、`Ultra`、`Elite`、`Enterprise`、`Ultimate`，均只有月额度，没有日限额或周限额。各档月额度和价格在 [充值/订阅页面](https://susutoken.com/purchase) 查看。历史套餐的额度与限额以 [我的订阅](https://susutoken.com/subscriptions) 显示为准。
 
 重复购买同一个订阅不会并行新增一份，而是延长时间，后一次在上一个订阅失效后生效。
 

@@ -21,7 +21,7 @@ An API key must be assigned to a group at creation. A regular key binds to exact
 
 The multiplier applies to a model's base price. Prices shown in the [model marketplace](https://susutoken.com/models) already include it and are the final billing prices.
 
-A group is a property of an API key and is unrelated to the account's subscription plan (Lite, Plus, Pro, and so on).
+A group is a property of an API key and is unrelated to the account's subscription plan (Lite, Pro, Max, and so on).
 
 The `Claude Max` group accepts only `Claude Code` clients. Other clients receive 403 `this group only allows Claude Code clients`. Check client restrictions in the model marketplace before choosing a group; see [The Claude Max Group](/en/docs/agents/claude-code#the-claude-max-group).
 

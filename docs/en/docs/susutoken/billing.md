@@ -16,7 +16,7 @@ Different API key groups may have different multipliers. The multiplier is appli
 
 Multipliers and client restrictions differ from group to group. Check [Core Concepts](/en/docs/concepts#groups) and the group description in the model marketplace before choosing.
 
-A group is a property of an API key and is unrelated to the subscription plans below (Lite, Plus, Pro, and so on). The names are similar but the two are different things.
+A group is a property of an API key and is unrelated to the subscription plans below (Lite, Pro, Max, and so on). The names are similar but the two are different things.
 
 **Example**
 
@@ -45,7 +45,7 @@ Both are bought on the [top-up/subscription page](https://susutoken.com/purchase
 
 ### Subscription
 
-Usually cheaper, valid for 30 days. Eight tiers are currently on sale, from lowest to highest: `Lite`, `Lite+`, `Plus`, `Plus+`, `Pro`, `Pro+`, `Max`, `Max+`. All have a monthly allowance with no daily or weekly limit. Check monthly allowances and prices on the [top-up/subscription page](https://susutoken.com/purchase). For older plans, refer to the allowances and limits shown in [My Subscriptions](https://susutoken.com/subscriptions).
+Usually cheaper, valid for 30 days. Nine tiers are currently on sale, from lowest to highest: `Lite`, `Basic`, `Standard`, `Pro`, `Max`, `Ultra`, `Elite`, `Enterprise`, `Ultimate`. All have a monthly allowance with no daily or weekly limit. Check monthly allowances and prices on the [top-up/subscription page](https://susutoken.com/purchase). For older plans, refer to the allowances and limits shown in [My Subscriptions](https://susutoken.com/subscriptions).
 
 Buying the same subscription again does not add a parallel one; it extends the duration, and the later purchase takes effect once the current one expires.
 
