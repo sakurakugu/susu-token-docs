@@ -82,10 +82,10 @@ WorkBuddy 会在模型页面显示实际的本地配置文件路径。WorkBuddy 
 | 提供商     | `自定义 / Custom`                               |
 | 接口地址   | `https://susutoken.com/v1/chat/completions`     |
 | API Key    | 苏苏的词元 API Key                               |
-| 模型名称   | 模型广场显示的精确模型 ID，例如 `gpt-6.2-astra` |
-| 工具调用   | 开启；`gpt-6.2-astra` 支持 Tool Calling         |
+| 模型名称   | 模型广场显示的精确模型 ID，例如 `gpt-6.3-astra` |
+| 工具调用   | 开启；`gpt-6.3-astra` 支持 Tool Calling         |
 | 图片输入   | 开启；允许 WorkBuddy 向模型发送图片             |
-| 思考模式   | 开启；使用 `gpt-6.2-astra` 的 reasoning 能力    |
+| 思考模式   | 开启；使用 `gpt-6.3-astra` 的 reasoning 能力    |
 | 自定义协议 | 保持关闭，使用 OpenAI Chat Completions 兼容协议 |
 
 <div style="text-align: center;">
@@ -93,14 +93,14 @@ WorkBuddy 会在模型页面显示实际的本地配置文件路径。WorkBuddy 
 </div>
 
 ::: tip 使用完整接口地址
-直接填写以 `/chat/completions` 结尾的完整地址。WorkBuddy 5.3.5 不会自动为 `/v1` 补全请求路径。
+直接填写以 `/chat/completions` 结尾的完整地址。WorkBuddy 5.13.2 不会自动为 `/v1` 补全请求路径。
 :::
 
 ::: warning 不要为苏苏的词元开启自定义协议
 开启后 WorkBuddy 会跳过标准 OpenAI Chat Completions 路径校验。该选项用于非标准网关或代理路径，苏苏的词元的标准 OpenAI-compatible 接口不需要开启。
 :::
 
-如果使用 [复合 Key](/docs/susutoken/composite-key)，模型名称还要带上分组前缀，例如 `GPT/gpt-6.2-astra`。前缀和模型 ID 必须与复合 Key 映射完全一致。
+如果使用 [复合 Key](/docs/susutoken/composite-key)，模型名称还要带上分组前缀，例如 `GPT/gpt-6.3-astra`。前缀和模型 ID 必须与复合 Key 映射完全一致。
 
 ### 4. 保存并验证
 
@@ -110,13 +110,13 @@ WorkBuddy 会在模型页面显示实际的本地配置文件路径。WorkBuddy 
      <img src="/images/workbuddy/08-save-model.png" width="538" alt="WorkBuddy 自定义模型表单，保存按钮已用红框标出" />
    </div>
 
-2. 保存后，确认 `gpt-6.2-astra` 出现在 **已保存模型** 中。
+2. 保存后，确认 `gpt-6.3-astra` 出现在 **已保存模型** 中。
 
    <div style="text-align: center;">
      <img src="/images/workbuddy/09-saved-model.png" width="925" alt="WorkBuddy 已保存模型列表中的 gpt-6.2-astra 模型卡片，目标卡片已用红框标出" />
    </div>
 
-3. 返回新任务，打开模型选择器，在 **自定义模型** 中选择 `gpt-6.2-astra`。
+3. 返回新任务，打开模型选择器，在 **自定义模型** 中选择 `gpt-6.3-astra`。
 
    <div style="text-align: center;">
      <img src="/images/workbuddy/10-select-custom-model.png" width="268" alt="WorkBuddy 模型选择器中的 gpt-6.2-astra 自定义模型，目标选项已用红框标出" />

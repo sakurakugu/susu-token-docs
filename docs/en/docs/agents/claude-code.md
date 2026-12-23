@@ -173,10 +173,10 @@ After configuration, run a request:
 
 ```bash
 claude --version
-claude -p "Reply with OK only" --model claude-sonnet-5-5 --tools "" --no-session-persistence
+claude -p "Reply with OK only" --model claude-sonnet-5-6 --tools "" --no-session-persistence
 ```
 
-Your key must support the example model. You can also set `--model` to `claude-opus-5-5` if your group supports it. This command makes a real, billed request; after receiving a reply, confirm it in the [usage logs](https://susutoken.com/usage).
+Your key must support the example model. You can also set `--model` to `claude-opus-5-6` if your group supports it. This command makes a real, billed request; after receiving a reply, confirm it in the [usage logs](https://susutoken.com/usage).
 
 If the client reports an authentication error, read the server message that follows. For example, insufficient balance can appear under `Failed to authenticate`. Check the balance, subscription, or key according to the specific error; see [Error Codes](/en/docs/errors).
 

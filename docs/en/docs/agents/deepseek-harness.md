@@ -40,11 +40,11 @@ Keep the terminal running and open `http://127.0.0.1:3080` in your browser. Use 
 | Base URL     | `https://susutoken.com/v1`                                 |
 | API protocol | `OpenAI Responses` (`openai-responses`)                    |
 | API key      | Your SusuToken API key                                     |
-| Model ID     | `gpt-6.2-astra`, or a full model ID supported by the group |
+| Model ID     | `gpt-6.3-astra`, or a full model ID supported by the group |
 
 Add models manually, or use **Fetch available models** to select and add them. With a [composite key](/en/docs/susutoken/composite-key), include the required model prefix.
 
-For Anthropic Messages, create a separate `susutoken-anthropic` provider, select `Anthropic Messages`, set the Base URL to `https://susutoken.com`, and enter a supported model ID, such as `claude-sonnet-5-5`.
+For Anthropic Messages, create a separate `susutoken-anthropic` provider, select `Anthropic Messages`, set the Base URL to `https://susutoken.com`, and enter a supported model ID, such as `claude-sonnet-5-6`.
 
 ## Verify
 

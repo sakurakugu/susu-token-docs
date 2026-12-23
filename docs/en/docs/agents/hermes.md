@@ -45,7 +45,7 @@ If `HERMES_HOME` is set, use the directory it specifies. Both `config.yaml` and 
 
    ```yaml
    model:
-     default: 'gpt-6.2-astra'
+     default: 'gpt-6.3-astra'
      provider: 'custom'
      base_url: 'https://susutoken.com/v1'
    ```

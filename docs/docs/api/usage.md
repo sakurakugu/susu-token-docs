@@ -36,15 +36,15 @@ HTTP 200，字段位于顶层。示例：
   "isValid": true,
   "status": "active",
   "remaining": 7,
-  "unit": "🍥",
-  "quota": { "limit": 10, "used": 3, "remaining": 7, "unit": "🍥" },
+  "unit": "🌸",
+  "quota": { "limit": 10, "used": 3, "remaining": 7, "unit": "🌸" },
   "balance": 12.5,
   "billing": {
     "mode": "auto",
     "source": "balance",
     "preferred_subscription_id": null,
     "available": true,
-    "unit": "🍥",
+    "unit": "🌸",
     "balance": 12.5,
     "remaining": 12.5
   }
@@ -141,7 +141,10 @@ HTTP 200，字段位于顶层。示例：
 ```json
 {
   "type": "error",
-  "error": { "type": "invalid_request_error", "message": "Invalid days, allowed range is 1-90" }
+  "error": {
+    "type": "invalid_request_error",
+    "message": "Invalid days, allowed range is 1-90"
+  }
 }
 ```
 

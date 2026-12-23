@@ -1,6 +1,6 @@
 # Billing
 
-SusuToken uses `🍥` inference credits as the billing unit. **Prices shown in the [model marketplace](https://susutoken.com/models) are the final billing prices.**
+SusuToken uses `🌸` inference credits as the billing unit. **Prices shown in the [model marketplace](https://susutoken.com/models) are the final billing prices.**
 
 ## How Prices Are Calculated
 

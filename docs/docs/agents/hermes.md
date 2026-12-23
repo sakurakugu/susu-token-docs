@@ -45,7 +45,7 @@ iex (irm https://raw.githubusercontent.com/NousResearch/hermes-agent/main/script
 
    ```yaml
    model:
-     default: 'gpt-6.2-astra'
+     default: 'gpt-6.3-astra'
      provider: 'custom'
      base_url: 'https://susutoken.com/v1'
    ```

@@ -40,11 +40,11 @@ npx @deepseek-ai/dsh web
 | API 地址  | `https://susutoken.com/v1`               |
 | API 协议  | `OpenAI Responses`（`openai-responses`） |
 | API Key   | 你的苏苏的词元 API Key                   |
-| 模型 ID   | `gpt-6.2-astra`，或分组支持的完整模型 ID |
+| 模型 ID   | `gpt-6.3-astra`，或分组支持的完整模型 ID |
 
 可手动添加模型，也可点击「获取可用模型」后勾选并添加。使用 [复合 Key](/docs/susutoken/composite-key) 时，模型 ID 要带对应前缀。
 
-使用 Anthropic Messages 时，另建 `susutoken-anthropic` 供应商，协议选 `Anthropic Messages`，API 地址 填 `https://susutoken.com`，模型填分组支持的 ID，例如 `claude-sonnet-5-5`。
+使用 Anthropic Messages 时，另建 `susutoken-anthropic` 供应商，协议选 `Anthropic Messages`，API 地址 填 `https://susutoken.com`，模型填分组支持的 ID，例如 `claude-sonnet-5-6`。
 
 ## 验证
 

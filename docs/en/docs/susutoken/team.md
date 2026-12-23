@@ -67,7 +67,7 @@ New members automatically inherit the team's current default member limits when 
 
 ## Member Limits
 
-Limits cap how much a single member can spend, across three windows: **daily, weekly, and monthly**. They use the same unit as your account balance (`🍥`).
+Limits cap how much a single member can spend, across three windows: **daily, weekly, and monthly**. They use the same unit as your account balance (`🌸`).
 
 - Enter `0` for **unlimited**.
 - Limits apply to regular members only. **The owner is never restricted by them.**

@@ -26,10 +26,10 @@ Referral cookie tracking is valid for **30 days**. If your friend opens the link
 | -------------- | --------------------------------------------------------- |
 | Rebate rate    | Subject to the actual rate displayed on the referral page |
 | Payout timing  | Credited as soon as the top-up completes                  |
-| Per-friend cap | Up to `1000🍥` **from each friend**                       |
+| Per-friend cap | Up to `1000🌸` **from each friend**                       |
 | Validity       | No expiry                                                 |
 
-The cap applies per invitee independently. Once cumulative rebates from a single invitee reach `1000🍥`, subsequent top-ups by that user no longer generate rebates, without affecting rebates from other users. If a rebate exceeds the remaining allowance for that invitee, only the remaining amount is credited.
+The cap applies per invitee independently. Once cumulative rebates from a single invitee reach `1000🌸`, subsequent top-ups by that user no longer generate rebates, without affecting rebates from other users. If a rebate exceeds the remaining allowance for that invitee, only the remaining amount is credited.
 
 ## Claiming Rewards
 

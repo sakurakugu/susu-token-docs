@@ -173,10 +173,10 @@ set CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC=1
 
 ```bash
 claude --version
-claude -p "只回复 OK" --model claude-sonnet-5-5 --tools "" --no-session-persistence
+claude -p "只回复 OK" --model claude-sonnet-5-6 --tools "" --no-session-persistence
 ```
 
-所选 Key 需要支持示例中的模型；如果分组支持 `claude-opus-5-5`，也可以将 `--model` 的值替换为它。该命令会发起真实请求并计费；收到回复后，在 [使用记录](https://susutoken.com/usage) 中确认请求。
+所选 Key 需要支持示例中的模型；如果分组支持 `claude-opus-5-6`，也可以将 `--model` 的值替换为它。该命令会发起真实请求并计费；收到回复后，在 [使用记录](https://susutoken.com/usage) 中确认请求。
 
 客户端出现认证错误时，查看后面的服务端消息。例如，余额不足也可能显示为 `Failed to authenticate`；应按具体错误检查余额、订阅或 Key，见 [错误码](/docs/errors)。
 

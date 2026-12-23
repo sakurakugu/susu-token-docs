@@ -6,7 +6,7 @@ Definitions of groups, account pools, and inference credits, and the stages at w
 
 | Term                  | Meaning                                                                               |
 | --------------------- | ------------------------------------------------------------------------------------- |
-| Inference credit `🍥` | The billing unit; account balance and subscription allowances are both measured in it |
+| Inference credit `🌸` | The billing unit; account balance and subscription allowances are both measured in it |
 | Group                 | A set of models with its own multiplier and capacity                                  |
 | Multiplier            | The factor a group applies to a model's base price                                    |
 | Account pool          | The set of upstream accounts a group maps to                                          |
