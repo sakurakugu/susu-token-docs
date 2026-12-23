@@ -62,12 +62,12 @@ export const sidebar = {
     {
       text: '编程客户端',
       items: [
-        { text: 'tf-cli', link: '/docs/susutoken/tf-cli' },
         { text: 'CC-Switch', link: '/docs/agents/cc-switch' },
         { text: 'Claude Code', link: '/docs/agents/claude-code' },
         { text: 'Codex', link: '/docs/agents/codex' },
         { text: 'DeepSeek Harness', link: '/docs/agents/deepseek-harness' },
         { text: 'Hermes', link: '/docs/agents/hermes' },
+        { text: 'Magpie', link: '/docs/agents/magpie' },
         { text: 'OpenCode', link: '/docs/agents/opencode' },
         { text: 'Pi', link: '/docs/agents/pi' },
         { text: 'WorkBuddy', link: '/docs/agents/workbuddy' },
@@ -131,12 +131,12 @@ export const enSidebar = {
     {
       text: 'Coding Clients',
       items: [
-        { text: 'tf-cli', link: '/en/docs/susutoken/tf-cli' },
         { text: 'CC-Switch', link: '/en/docs/agents/cc-switch' },
         { text: 'Claude Code', link: '/en/docs/agents/claude-code' },
         { text: 'Codex', link: '/en/docs/agents/codex' },
         { text: 'DeepSeek Harness', link: '/en/docs/agents/deepseek-harness' },
         { text: 'Hermes', link: '/en/docs/agents/hermes' },
+        { text: 'Magpie', link: '/en/docs/agents/magpie' },
         { text: 'OpenCode', link: '/en/docs/agents/opencode' },
         { text: 'Pi', link: '/en/docs/agents/pi' },
         { text: 'WorkBuddy', link: '/en/docs/agents/workbuddy' },

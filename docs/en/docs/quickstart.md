@@ -20,7 +20,7 @@ For groups, account pools, inference credits, and other terms, see [Core Concept
 
 Best for terminal workflows, programming tasks, or users who want AI Agent assistance while developing.
 
-Follow the guide for your client. To manage keys and models together, use [tf-cli](/en/docs/susutoken/tf-cli) to launch clients through `tf` in the terminal. For graphical provider configuration, use [CC-Switch](/en/docs/agents/cc-switch). Neither tool is a prerequisite.
+Follow the guide for your client. To manage keys and models together, use [Magpie](/en/docs/agents/magpie) to assign SusuToken models to multiple clients such as Claude Code and Codex. For graphical provider configuration, use [CC-Switch](/en/docs/agents/cc-switch). Neither tool is a prerequisite.
 
 | Client guide                                         | Best for                                        |
 | ---------------------------------------------------- | ----------------------------------------------- |
@@ -30,6 +30,7 @@ Follow the guide for your client. To manage keys and models together, use [tf-cl
 | [Pi](/en/docs/agents/pi)                             | Extensible terminal coding agent                |
 | [DeepSeek Harness](/en/docs/agents/deepseek-harness) | Desktop and Web UI with custom model APIs       |
 | [Hermes](/en/docs/agents/hermes)                     | Lightweight terminal agent                      |
+| [Magpie](/en/docs/agents/magpie)                     | Local gateway for managing models across clients |
 
 ## Confirm the Integration
 

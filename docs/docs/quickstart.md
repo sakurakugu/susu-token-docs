@@ -20,7 +20,7 @@
 
 适合在终端工作、有编程需求或希望使用 AI Agent 辅助开发的用户。
 
-按所用客户端查看对应教程。需要统一管理 Key 和模型时，可选用 [tf-cli](/docs/susutoken/tf-cli)，在终端通过 `tf` 启动客户端；偏好图形界面管理供应商配置时，可选用 [CC-Switch](/docs/agents/cc-switch)。两者都不是接入的前置条件。
+按所用客户端查看对应教程。需要统一管理 Key 和模型时，可选用 [Magpie](/docs/agents/magpie)，把苏苏的词元的模型分配给 Claude Code、Codex 等多个客户端；偏好图形界面管理供应商配置时，可选用 [CC-Switch](/docs/agents/cc-switch)。两者都不是接入的前置条件。
 
 | 客户端教程                                        | 适用场景                            |
 | ------------------------------------------------- | ----------------------------------- |
@@ -30,6 +30,7 @@
 | [Pi](/docs/agents/pi)                             | 可扩展的终端编程 Agent              |
 | [DeepSeek Harness](/docs/agents/deepseek-harness) | 支持自定义模型接口的桌面端与 Web UI |
 | [Hermes](/docs/agents/hermes)                     | 轻量终端 Agent                      |
+| [Magpie](/docs/agents/magpie)                     | 本地网关，统一管理和切换多个客户端的模型 |
 
 ## 确认接入成功
 
