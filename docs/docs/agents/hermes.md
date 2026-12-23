@@ -1,6 +1,6 @@
 ---
-verifiedAt: '2026-10-13'
-verifiedWith: 'macOS 27.0.1（arm64）；Hermes v0.21.6、Python 3.14.7；源码安装、config.yaml 与 .env 配置、gpt-6.2-astra 对话。'
+verifiedAt: '2026-12-24'
+verifiedWith: 'Windows 11（10.0.26300，x64）；Hermes v0.21.6、Python 3.14.7；源码安装、config.yaml 与 .env 配置、gpt-6.2-astra 对话。'
 ---
 
 # Hermes 使用指南

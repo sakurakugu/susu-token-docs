@@ -1,13 +1,13 @@
 ---
-verifiedAt: '2026-12-16'
-verifiedWith: 'macOS 27.3 (arm64), desktop app 26.1212.41730. Added and switched to SusuToken in the app, authenticated via an environment variable, and received a Responses reply from gpt-6.2-astra.'
+verifiedAt: '2026-12-24'
+verifiedWith: 'Windows 11 (10.0.26300, x64), desktop app 26.1212.41730. Added and switched to SusuToken in the app, authenticated via an environment variable, and received a Responses reply from gpt-6.2-astra.'
 ---
 
 # Codex Guide
 
 `Codex` is an AI Agent tool designed for code generation, modification, and review.
 
-The October 11, 2026 test also verified a regular-key Responses request in Codex CLI `0.162.1`. It used a manually configured provider, `CODEX_API_KEY`, and `gpt-6.2-astra` in the ChatGPT group. The request was confirmed in the usage logs.
+The December 24, 2026 test also verified a regular-key Responses request in Codex CLI `0.177.4`. It used a manually configured provider, `CODEX_API_KEY`, and `gpt-6.2-astra` in the ChatGPT group. The request was confirmed in the usage logs.
 
 ## Installation
 

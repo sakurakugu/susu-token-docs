@@ -1,6 +1,6 @@
 # Supported Countries and Regions
 
-Effective date: May 13, 2026
+Effective date: December 24, 2026
 
 This document describes the regions where SusuToken currently supports commercial API access and related services.
 

@@ -1,6 +1,6 @@
 ---
-verifiedAt: '2026-10-13'
-verifiedWith: 'macOS 27.0.1 (arm64); Claude Code 2.1.289; manual settings.json configuration, ANTHROPIC_AUTH_TOKEN authentication, claude-sonnet-5-5 chat.'
+verifiedAt: '2026-12-24'
+verifiedWith: 'Windows 11 (10.0.26300, x64); Claude Code 2.1.268; manual settings.json configuration, ANTHROPIC_AUTH_TOKEN authentication, claude-sonnet-5-5 chat.'
 ---
 
 # Claude Code Guide

@@ -1,6 +1,6 @@
 # Terms of Service
 
-Effective date: May 13, 2026
+Effective date: December 24, 2026
 
 This document describes the basic terms for using SusuToken services. It applies to the SusuToken website, console, API, API keys, documentation, and related integration methods.
 

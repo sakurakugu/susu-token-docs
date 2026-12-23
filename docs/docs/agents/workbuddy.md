@@ -1,5 +1,5 @@
 ---
-verifiedAt: '2026-08-22'
+verifiedAt: '2026-12-24'
 ---
 
 # WorkBuddy 使用指南

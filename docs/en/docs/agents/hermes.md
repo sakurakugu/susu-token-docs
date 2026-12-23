@@ -1,6 +1,6 @@
 ---
-verifiedAt: '2026-10-13'
-verifiedWith: 'macOS 27.0.1 (arm64); Hermes v0.21.6, Python 3.14.7; source installation, config.yaml and .env configuration, gpt-6.2-astra chat.'
+verifiedAt: '2026-12-24'
+verifiedWith: 'Windows 11 (10.0.26300, x64); Hermes v0.21.6, Python 3.14.7; source installation, config.yaml and .env configuration, gpt-6.2-astra chat.'
 ---
 
 # Hermes Guide

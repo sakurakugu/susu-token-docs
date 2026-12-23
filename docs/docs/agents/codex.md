@@ -1,13 +1,13 @@
 ---
-verifiedAt: '2026-12-16'
-verifiedWith: 'macOS 27.3（arm64），桌面 App 26.1212.41730。通过图形界面添加并切换至苏苏的词元，使用环境变量认证，gpt-6.2-astra 经 Responses 返回测试回复。'
+verifiedAt: '2026-12-24'
+verifiedWith: 'Windows 11（10.0.26300，x64），桌面 App 26.1212.41730。通过图形界面添加并切换至苏苏的词元，使用环境变量认证，gpt-6.2-astra 经 Responses 返回测试回复。'
 ---
 
 # Codex 使用指南
 
 `Codex` 是一款专为代码生成、修改和审查设计的 AI Agent 工具。
 
-2026-10-11 也使用 Codex CLI `0.162.1` 验证过普通 Key 的 Responses 请求。测试使用手动供应商配置和 `CODEX_API_KEY`，模型为 ChatGPT 分组的 `gpt-6.2-astra`，已核对使用记录。
+2026-12-24 也使用 Codex CLI `0.177.4` 验证过普通 Key 的 Responses 请求。测试使用手动供应商配置和 `CODEX_API_KEY`，模型为 ChatGPT 分组的 `gpt-6.2-astra`，已核对使用记录。
 
 ## 安装
 
