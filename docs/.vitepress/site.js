@@ -73,10 +73,10 @@ export const sidebar = {
         { text: 'WorkBuddy', link: '/docs/agents/workbuddy' },
       ],
     },
-    /* {
+    {
       text: '图像创作',
       items: [{ text: '创作台', link: '/docs/susutoken/creative' }],
-    }, */
+    },
     {
       text: '故障处理',
       items: [
@@ -142,10 +142,10 @@ export const enSidebar = {
         { text: 'WorkBuddy', link: '/en/docs/agents/workbuddy' },
       ],
     },
-    /* {
+    {
       text: 'Image Creation',
       items: [{ text: 'Creative Studio', link: '/en/docs/susutoken/creative' }],
-    }, */
+    },
     {
       text: 'Troubleshooting',
       items: [

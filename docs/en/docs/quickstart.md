@@ -44,7 +44,7 @@ This only confirms that this text conversation worked. Test tool calls, images, 
 
 After integration, the following may be useful:
 
-<!-- - [Creative Studio](https://susutoken.com/creative) - generate images directly on the web without client or API configuration -->
+- [Creative Studio](https://susutoken.com/creative) - generate images directly on the web without client or API configuration
 - [Composite Key](/en/docs/susutoken/composite-key) - bind one key to several groups and switch with prefixes
 - [Fast Mode](/en/docs/susutoken/fast-mode) - force the high-priority tier at the key level
 - [Team](/en/docs/susutoken/team) - share the owner's balance while everyone keeps their own keys

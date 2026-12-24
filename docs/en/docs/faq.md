@@ -22,13 +22,13 @@ For image generation through the API, choose a group based on the model you need
 | `Google Image`  | `nano-banana-2`, `nano-banana-2.1`, `nano-banana-pro` |
 | `Grok Image`    | `grok-imagine-image-2.0`                              |
 
-Select the corresponding group when creating an API key. Check the [model marketplace](https://susutoken.com/models) for the full model list and current multipliers. <!-- In the web Creative Studio, select a model directly; no API key is needed. -->
+Select the corresponding group when creating an API key. Check the [model marketplace](https://susutoken.com/models) for the full model list and current multipliers. In the web [Creative Studio](/en/docs/susutoken/creative), select a model directly; no API key is needed.
 
 A group without image generation returns 403 `Image generation is not enabled for this group`, see [Error Codes](/en/docs/errors#group-capabilities).
 
-<!-- ## How can I generate images?
+## How can I generate images?
 
-- **Web Creative Studio**: Visit the SusuToken Creative Studio directly. Generate images online with no API setup or client downloads required. -->
+- **Web Creative Studio**: Visit the [SusuToken Creative Studio](https://susutoken.com/creative) directly. Generate images online with no API setup or client downloads required.
 
 ## Image requests time out during a long wait
 
