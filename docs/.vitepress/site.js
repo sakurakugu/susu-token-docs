@@ -194,7 +194,7 @@ const enSearch = {
 }
 
 export const rootThemeConfig = {
-  logo: '/logo.svg',
+  logo: '/logo.png',
   nav: navItems,
   search,
   sidebar,
@@ -223,7 +223,7 @@ export const rootThemeConfig = {
 }
 
 export const enThemeConfig = {
-  logo: '/logo.svg',
+  logo: '/logo.png',
   nav: enNavItems,
   search: enSearch,
   sidebar: enSidebar,

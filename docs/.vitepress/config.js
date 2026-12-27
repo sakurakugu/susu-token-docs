@@ -130,7 +130,7 @@ export default defineConfig({
   base,
   cleanUrls: false,
   lastUpdated: true,
-  head: [['link', { rel: 'icon', type: 'image/svg+xml', href: withBasePath(base, '/logo.svg') }]],
+  head: [['link', { rel: 'icon', type: 'image/png', href: withBasePath(base, '/favicon.png') }]],
   locales,
   themeConfig: rootThemeConfig,
   vite: {
