@@ -41,7 +41,6 @@ Billing, error codes, and API endpoint pages carry no verification date. They tr
 
 When a guide no longer matches reality, use any of these:
 
-- "Edit this page on GitHub" at the bottom of the page
 - An issue on the [repository](https://github.com/sakurakugu/susu-token-docs), naming the client and version
 - The template in [Troubleshooting](/en/docs/troubleshooting#how-to-report-a-problem)
 

@@ -5,9 +5,6 @@ export const siteDescription = '苏苏的词元文档站，包含 Quickstart、F
 export const enSiteDescription =
   'SusuToken documentation site with quickstart, FAQ, and integration guides.'
 
-export const repoUrl = 'https://github.com/sakurakugu/susu-token-docs'
-export const editLinkPattern = `${repoUrl}/edit/main/docs/:path`
-
 const copyrightYear = new Date().getFullYear()
 
 export const consoleUrl = CONSOLE_URL
@@ -207,10 +204,6 @@ export const rootThemeConfig = {
     text: '最后更新于',
     formatOptions: { dateStyle: 'short', timeStyle: 'short' },
   },
-  editLink: {
-    pattern: editLinkPattern,
-    text: '在 GitHub 上编辑此页',
-  },
   returnToTopLabel: '回到顶部',
   sidebarMenuLabel: '菜单',
   darkModeSwitchLabel: '主题',
@@ -238,10 +231,6 @@ export const enThemeConfig = {
   lastUpdated: {
     text: 'Last updated',
     formatOptions: { dateStyle: 'short', timeStyle: 'short' },
-  },
-  editLink: {
-    pattern: editLinkPattern,
-    text: 'Edit this page on GitHub',
   },
   notFound: {
     title: 'Page Not Found',
