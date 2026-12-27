@@ -94,7 +94,7 @@ The result is placed on the canvas as a new image, and the original is kept.
 5. Click send.
 
    <div style="text-align: center;">
-     <img src="/images/creative/step-11-inpaint-result.png" alt="The artwork after inpainting, with the painted area replaced by a crane" />
+     <img src="/images/creative/step-11-inpaint-result.png" alt="The artwork after inpainting, with the sun replaced by a moon" />
    </div>
 
 Inpainting is currently provided by the image models in the OpenAI group.

@@ -94,7 +94,7 @@
 5. 点击发送。
 
    <div style="text-align: center;">
-     <img src="/images/creative/step-11-inpaint-result.png" alt="局部重绘后的字画，涂抹区域被替换成一只仙鹤" />
+     <img src="/images/creative/step-11-inpaint-result.png" alt="局部重绘后的字画，太阳被替换成一轮月亮" />
    </div>
 
 局部重绘目前由 OpenAI 分组的图片模型提供。
