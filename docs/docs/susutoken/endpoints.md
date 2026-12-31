@@ -1,14 +1,15 @@
 # API 端点
 
-大多数客户端在配置时需要填写 API 地址（Base URL）。苏苏的词元按协议格式提供三个入口。
+大多数客户端在配置时需要填写 API 地址（Base URL）。苏苏的词元按协议格式提供四个入口。
 
 ## 协议入口
 
-| 协议格式       | Base URL                   | 典型请求路径                                    |
-| -------------- | -------------------------- | ----------------------------------------------- |
-| OpenAI 格式    | `https://susutoken.com/v1` | `POST /chat/completions` 或 `POST /responses`   |
-| Anthropic 格式 | `https://susutoken.com`    | `POST /v1/messages`                             |
-| Gemini 格式    | `https://susutoken.com`    | `POST /v1beta/models/<模型 ID>:generateContent` |
+| 协议格式             | Base URL                   | 典型请求路径                                    |
+| -------------------- | -------------------------- | ----------------------------------------------- |
+| OpenAI 格式          | `https://susutoken.com/v1` | `POST /chat/completions` 或 `POST /responses`   |
+| Anthropic 格式       | `https://susutoken.com`    | `POST /v1/messages`                             |
+| Gemini 格式          | `https://susutoken.com`    | `POST /v1beta/models/<模型 ID>:generateContent` |
+| Jev / SystemOne 格式 | `https://susutoken.com`    | `POST /v1/systemone`                            |
 
 OpenAI 格式和 Anthropic 格式的端点可在 [API 密钥页面](https://susutoken.com/keys) 顶部一键复制：
 
@@ -20,11 +21,12 @@ OpenAI 格式和 Anthropic 格式的端点可在 [API 密钥页面](https://susu
 
 格式由客户端决定，分组必须支持同一格式。
 
-| 格式                       | 适用客户端                                                                      |
-| -------------------------- | ------------------------------------------------------------------------------- |
-| OpenAI 格式（`/v1` 结尾）  | OpenCode、DeepSeek Harness（选择 OpenAI 协议时），以及标注「OpenAI 兼容」的工具 |
-| Anthropic 格式（无 `/v1`） | `Claude Code` 等原生走 Anthropic 协议的客户端                                   |
-| Gemini 格式                | 使用 Google 原生协议的客户端和 SDK，模型 ID 写在请求路径里                      |
+| 格式                       | 适用客户端                                                                         |
+| -------------------------- | ---------------------------------------------------------------------------------- |
+| OpenAI 格式（`/v1` 结尾）  | OpenCode、DeepSeek Harness（选择 OpenAI 协议时），以及标注「OpenAI 兼容」的工具    |
+| Anthropic 格式（无 `/v1`） | `Claude Code` 等原生走 Anthropic 协议的客户端                                      |
+| Gemini 格式                | 使用 Google 原生协议的客户端和 SDK，模型 ID 写在请求路径里                         |
+| Jev / SystemOne 格式       | `Jev` 分组使用的 TypeSafe 官方 SDK ，把 Base URL 设为 `https://susutoken.com` 即可 |
 
 客户端配置项写 `ANTHROPIC_BASE_URL` 的用 Anthropic 格式，写 `OPENAI_BASE_URL` 的用 OpenAI 格式。`Base URL` 是通用字段名，不能据此判断协议，应先确认所选供应商类型。具体填法各接入教程里都有写明。
 
@@ -36,12 +38,12 @@ OpenAI 格式包含 Chat Completions 和 Responses 等不同接口；例如 Code
 
 API Key 通过请求头传递，多数客户端会自动处理。
 
-| 入口                        | 支持的认证方式                                                             |
-| --------------------------- | -------------------------------------------------------------------------- |
-| OpenAI 格式、Anthropic 格式 | `Authorization: Bearer <Key>`、`x-api-key: <Key>`、`x-goog-api-key: <Key>` |
-| Gemini 格式                 | 以上三种，另支持查询参数 `?key=<Key>`                                      |
+| 入口                          | 支持的认证方式                                                             |
+| ----------------------------- | -------------------------------------------------------------------------- |
+| OpenAI 格式、Anthropic 等格式 | `Authorization: Bearer <Key>`、`x-api-key: <Key>`、`x-goog-api-key: <Key>` |
+| Gemini 格式                   | 以上三种，另支持查询参数 `?key=<Key>`                                      |
 
-OpenAI 格式和 Anthropic 格式不接受通过查询参数传 Key，会返回 400。Gemini 格式的 `?api_key=` 同样已废弃，请使用 `?key=` 或请求头。
+OpenAI 格式、Anthropic 等格式不接受通过查询参数传 Key，会返回 400。Gemini 格式的 `?api_key=` 同样已废弃，请使用 `?key=` 或请求头。
 
 使用[复合 Key](/docs/susutoken/composite-key) 时，模型 ID 需要带前缀，Gemini 格式的前缀写在路径中。
 
@@ -75,6 +77,43 @@ curl -X POST 'https://susutoken.com/v1/tools/ocr' \
 ```
 
 **与聊天内置搜索的区别**：`POST /v1/tools/search`（以及配套抓取网页的 `POST /v1/tools/fetch`）是独立的纯工具接口，直接返回搜索或抓取结果，不经过对话模型推理；而在对话接口（`/v1/responses`、`/v1/chat/completions`、`/v1/messages`）中通过模型工具调用触发的联网搜索，或搭配对话模型（如 `deepseek-flash`、`deepseek-v4-pro`）使用的 `/v1/alpha/search`，属于模型推理流程中的搜索能力，需要指定对话模型并按对应链路计费。
+
+## Jev / SystemOne 格式
+
+`Jev` 分组使用 TypeSafe 的 SystemOne 协议，向模型发送 `state` 和一组 `questions`，一次请求返回每个问题的结构化判断结果，不走对话补全格式。
+
+- 请求地址：`POST https://susutoken.com/v1/systemone`
+- 模型 ID 写在请求体 `model` 中，例如 `jev-latest`、`jev-preview`；也可以用查询参数 `?model=<模型 ID>` 传递，两处同时提供时必须一致。使用复合 Key 时同样需要模型前缀。
+- 问题类型支持 `noul`、`choice`、`score`、`box`，答案在响应的 `answers` 中按问题名返回。
+- 带图片或 `box` 问题需要请求头 `TypeSafe-Danger-Zone-Images: true`；图片可放在 `assets` 的 `data_base64` 中，也可用 `multipart/form-data` 上传（第一段为名为 `request` 的 JSON，其余图片各占一段，由 asset 的 `part` 引用）。
+- 长上下文请求需加 `TypeSafe-Danger-Zone-Long-Context: true`。
+- 不支持流式，`stream: true` 会返回 400；请求体上限为 32 MiB。
+
+```bash
+curl -X POST 'https://susutoken.com/v1/systemone' \
+  -H 'Authorization: Bearer <Key>' \
+  -H 'Content-Type: application/json' \
+  -d '{
+    "model": "jev-latest",
+    "state": "我本月被重复扣了两次订阅费。",
+    "questions": {
+      "billing": {
+        "type": "noul",
+        "instructions": "这条消息是否与账单有关？"
+      }
+    }
+  }'
+```
+
+响应示例：
+
+```json
+{
+  "model": "jev-1.14.0",
+  "answers": { "billing": { "type": "noul", "noul": 0.99 } },
+  "usage": { "input_tokens": 282, "output_tokens": 20 }
+}
+```
 
 ## 相关入口
 
