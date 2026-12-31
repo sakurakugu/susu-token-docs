@@ -293,6 +293,6 @@ Skill 会依次确认目标模型、原始窗口大小、有效窗口比例和�
 
 ## codex-auto-review
 
-本站 GPT 分组当前默认将 `codex-auto-review` 重定向到 `gpt-6.2-sol`。
+本站 GPT 分组当前默认将 `codex-auto-review` 重定向到 `gpt-6.1-terra`。
 
 如需使用其他模型，可以在 [API 密钥页面](https://susutoken.com/keys) 设置该 Key 的模型重定向。目标模型须在所选分组中可用，价格可在 [模型广场](https://susutoken.com/models) 查看。

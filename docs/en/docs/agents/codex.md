@@ -293,6 +293,6 @@ The skill confirms the target models, raw window size, effective-window percenta
 
 ## About codex-auto-review
 
-GPT groups on this site currently redirect `codex-auto-review` to `gpt-6.2-sol` by default.
+GPT groups on this site currently redirect `codex-auto-review` to `gpt-6.1-terra` by default.
 
 To use another model, configure a model redirect for your key on the [API keys page](https://susutoken.com/keys). The target model must be available in the selected group; check its price in the [model marketplace](https://susutoken.com/models).
